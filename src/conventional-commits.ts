@@ -41,7 +41,7 @@ export class ConventionalCommits {
     }
 
     const ret: string[] = []
-    input.map((code) => {
+    input.forEach((code) => {
       if (code) {
         const emoji = this.devmoji.get(code)
         if (!ret.includes(emoji)) ret.push(emoji)
