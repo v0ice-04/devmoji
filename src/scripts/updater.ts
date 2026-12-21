@@ -56,7 +56,7 @@ export async function update() {
             match[1]
               .split("-")
               .map((x) => {
-                const xx = parseInt(x, 16)
+                const xx = Number.parseInt(x, 16)
                 let ret = String.fromCodePoint(xx)
                 if (variations.has(x) && xx !== 0xfe0f)
                   ret += String.fromCodePoint(0xfe0f)
